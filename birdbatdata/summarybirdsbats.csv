@@ -1,0 +1,32 @@
+"group","column","metric","value","species"
+"Birds","North AudioMoth","Species richness",30,NA
+"Birds","North AudioMoth","Species detected per recording",7.53846153846154,NA
+"Birds","North point counts","Species richness",21,NA
+"Birds","North point counts","Species detected per recording",7.5,NA
+"Birds","South AudioMoth","Species richness",33,NA
+"Birds","South AudioMoth","Species detected per recording",6.46666666666667,NA
+"Birds","South point counts","Species richness",16,NA
+"Birds","South point counts","Species detected per recording",4.5,NA
+"Bats","North","Species richness",15,NA
+"Bats","North","Species detected per recording",7.09090909090909,NA
+"Bats","South","Species richness",8,NA
+"Bats","South","Species detected per recording",3,NA
+"Birds","North point counts","Species of interest",1,"Curlew"
+"Birds","North point counts","Species of interest",1,"Oystercatcher"
+"Birds","North point counts","Species of interest",1,"Kestrel"
+"Birds","North point counts","Species of interest",1,"Golden eagle"
+"Birds","North AudioMoth","Species of interest",1,"Redwing"
+"Birds","North AudioMoth","Species of interest",1,"Kingfisher"
+"Birds","North AudioMoth","Species of interest",1,"Chough"
+"Birds","South AudioMoth","Species of interest",1,"Redwing"
+"Birds","South AudioMoth","Species of interest",1,"Kingfisher"
+"Birds","South AudioMoth","Species of interest",1,"Chough"
+"Bats","North","Species of interest",1,"Common pipistrelle"
+"Bats","North","Species of interest",1,"Nathusius' pipistrelle"
+"Bats","North","Species of interest",1,"Daubenton's bat"
+"Bats","North","Species of interest",1,"Brown long-eared bat"
+"Bats","North","Species of interest",1,"Soprano pipistrelle"
+"Bats","South","Species of interest",1,"Common pipistrelle"
+"Bats","South","Species of interest",1,"Nathusius' pipistrelle"
+"Bats","South","Species of interest",1,"Brown long-eared bat"
+"Bats","South","Species of interest",1,"Soprano pipistrelle"
