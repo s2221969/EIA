@@ -1,0 +1,38 @@
+"category","group","Scientific name","common","legislation","sbl","sensitive","records","firstyear","lastyear"
+"Legally protected","Amphibia","Rana temporaria","Common Frog","WCA 1981 Schedule 5 4",FALSE,FALSE,2,2016,2024
+"Legally protected","Aves","Aquila chrysaetos","Golden Eagle","WCA 1981 Schedule 1 (Part I); WCA 1981 Schedule 1A; WCA 1981 Schedule A1; WCA 1981 Schedule 4",FALSE,TRUE,26,2020,2025
+"Legally protected","Aves","Turdus iliacus","Redwing","WCA 1981 Schedule 1 (Part I)",FALSE,TRUE,14,2019,2025
+"Legally protected","Aves","Turdus pilaris","Fieldfare","WCA 1981 Schedule 1 (Part I)",FALSE,TRUE,12,2016,2025
+"Legally protected","Aves","Fringilla montifringilla","Brambling","WCA 1981 Schedule 1 (Part I); WCA 1981 Schedule 3 (Part I)",FALSE,TRUE,2,2022,2023
+"Legally protected","Aves","Tyto alba","Barn Owl","WCA 1981 Schedule 1 (Part I); WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,2,2022,2022
+"Legally protected","Aves","Circus cyaneus","Hen Harrier","WCA 1981 Schedule 1 (Part I); WCA 1981 Schedule 1A",TRUE,TRUE,1,2021,2021
+"Legally protected","Aves","Loxia curvirostra","Crossbill","WCA 1981 Schedule 1 (Part I)",FALSE,FALSE,1,2021,2021
+"Legally protected","Aves","Plectrophenax nivalis","Snow Bunting","WCA 1981 Schedule 1 (Part I)",FALSE,TRUE,1,2019,2019
+"Legally protected","Mammalia","Pipistrellus pipistrellus","Common Pipistrelle","HR 1994 Schedule 2: European protected species",TRUE,FALSE,310,2016,2016
+"Legally protected","Mammalia","Pipistrellus pygmaeus","Soprano Pipistrelle","HR 1994 Schedule 2: European protected species",TRUE,FALSE,57,2016,2016
+"Legally protected","Mammalia","Sciurus vulgaris","Red Squirrel","WCA 1981 Schedule 5; WCA 1981 Schedule 6",TRUE,FALSE,56,2016,2025
+"Legally protected","Mammalia","Plecotus auritus","Brown Long-eared Bat","HR 1994 Schedule 2: European protected species",TRUE,FALSE,6,2016,2016
+"Legally protected","Mammalia","Meles meles","Badger","PBA 1992 not applicable; WCA 1981 Schedule 6",FALSE,TRUE,1,2017,2017
+"Legally protected","Mammalia","Myotis","Myotis Bat species","HR 1994 Schedule 2: European protected species",FALSE,FALSE,1,2016,2016
+"Legally protected","Reptilia","Zootoca vivipara","Common Lizard","WCA 1981 Schedule 5 1, 4",FALSE,FALSE,4,2023,2025
+"Legally protected","Reptilia","Anguis fragilis","Slow-worm","WCA 1981 Schedule 5 1, 4",FALSE,FALSE,2,2023,2023
+"Legally protected","Reptilia","Vipera berus","Adder","WCA 1981 Schedule 5 1, 4",TRUE,FALSE,2,2022,2025
+"Scottish Biodiversity List only","Aves","Falco tinnunculus","Kestrel","",TRUE,FALSE,43,2016,2025
+"Scottish Biodiversity List only","Aves","Alauda arvensis","Skylark","",TRUE,FALSE,4,2016,2025
+"Scottish Biodiversity List only","Aves","Muscicapa striata","Spotted Flycatcher","",TRUE,FALSE,2,2021,2023
+"Scottish Biodiversity List only","Aves","Gallinago gallinago","Snipe","WCA 1981 Schedule 2; WCA 1981 Schedule 3 (Part III)",TRUE,FALSE,1,2022,2022
+"Scottish Biodiversity List only","Aves","Linaria flavirostris","Twite","",TRUE,FALSE,1,2023,2023
+"Scottish Biodiversity List only","Aves","Pluvialis apricaria","Golden Plover","WCA 1981 Schedule 2; WCA 1981 Schedule 3 (Part III)",TRUE,FALSE,1,2023,2023
+"Scottish Biodiversity List only","Aves","Turdus torquatus","Ring Ouzel","",TRUE,FALSE,1,2025,2025
+"Scottish Biodiversity List only","Aves","Vanellus vanellus","Lapwing","",TRUE,FALSE,1,2018,2018
+"Scottish Biodiversity List only","Insecta","Hipparchia semele","Grayling","",TRUE,FALSE,1,2016,2016
+"Scottish Biodiversity List only","Magnoliopsida","Fraxinus excelsior","Ash","",TRUE,FALSE,1,2017,2017
+"WCA Schedule 3 only","Aves","Fringilla coelebs","Chaffinch","WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,98,2016,2025
+"WCA Schedule 3 only","Aves","Turdus merula","Blackbird","WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,62,2016,2025
+"WCA Schedule 3 only","Aves","Turdus philomelos","Song Thrush","WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,52,2016,2025
+"WCA Schedule 3 only","Aves","Prunella modularis","Dunnock","WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,40,2016,2025
+"WCA Schedule 3 only","Aves","Carduelis carduelis","Goldfinch","WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,35,2016,2025
+"WCA Schedule 3 only","Aves","Columba palumbus","Woodpigeon","WCA 1981 Schedule 3 (Part II)",FALSE,FALSE,30,2016,2025
+"WCA Schedule 3 only","Aves","Emberiza schoeniclus","Reed Bunting","WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,16,2016,2021
+"WCA Schedule 3 only","Aves","Sturnus vulgaris","Starling","WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,16,2016,2025
+"WCA Schedule 3 only","Aves","Pyrrhula pyrrhula","Bullfinch","WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,13,2016,2025
