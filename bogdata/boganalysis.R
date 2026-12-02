@@ -7,7 +7,7 @@ invertebrates <- read.csv("bogdata.csv", na.strings = c("", "NA"), fileEncoding 
 #removing empty rows and note row at the bottom (with no occurrenceID)
 invertebrates <- subset(invertebrates, !is.na(occurrenceID))
 
-#eventID is only written on the first row of each sample, so copying it to the rows below
+#eventID is only written on the first row of each sample, so copying it to rows below
 invertebrates <- fill(invertebrates, eventID)
 
 #fixing spelling and making counts numeric
@@ -19,7 +19,7 @@ invertebrates$method <- ifelse(grepl("-PD-", invertebrates$eventID), "Pond dippi
 pond <- subset(invertebrates, method == "Pond dipping" & occurrenceStatus == "present")
 kick <- subset(invertebrates, method == "Kick sampling")
 
-#simple richness and abundance for the bog (pond dips only)
+#richness and abundance for the bog (pond dips only)
 dips <- n_distinct(invertebrates$eventID[invertebrates$method == "Pond dipping"])   #number of pond-dip sites
 taxa.per.dip <- pond %>% group_by(eventID) %>% summarise(taxa = n_distinct(scientificName))   #taxa in each dip site
 pond.summary <- data.frame(dip_sites = dips,
