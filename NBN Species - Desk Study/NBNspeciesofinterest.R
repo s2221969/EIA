@@ -2,10 +2,10 @@
 library(tidyverse)
 library(readxl)
 
-#loading the full NBN Atlas download (5318 records at 290 locations)
+#loading the full NBN Atlas download 
 nbn <- read.csv("data.csv", check.names = FALSE, na.strings = c("", "NA"), strip.white = TRUE)
 
-#keeping only accepted records (removes "Unconfirmed - not reviewed" and "Unconfirmed - plausible")
+#keeping only accepted records (removing "Unconfirmed - not reviewed" and "Unconfirmed - plausible")
 nbn <- subset(nbn, grepl("^Accepted", `Identification verification status`))
 nrow(nbn)
 
