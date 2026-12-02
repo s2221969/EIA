@@ -1,0 +1,19 @@
+"category","group","Scientific name","common","legislation","sbl","sensitive","records"
+"Legally protected","Amphibia","Rana temporaria","Common Frog","WCA 1981 Schedule 5 4",FALSE,FALSE,2
+"Legally protected","Aves","Aquila chrysaetos","Golden Eagle","WCA 1981 Schedule 1 (Part I); WCA 1981 Schedule 1A; WCA 1981 Schedule A1; WCA 1981 Schedule 4",FALSE,TRUE,26
+"Legally protected","Aves","Turdus iliacus","Redwing","WCA 1981 Schedule 1 (Part I)",FALSE,TRUE,14
+"Legally protected","Aves","Turdus pilaris","Fieldfare","WCA 1981 Schedule 1 (Part I)",FALSE,TRUE,12
+"Legally protected","Aves","Fringilla montifringilla","Brambling","WCA 1981 Schedule 1 (Part I); WCA 1981 Schedule 3 (Part I)",FALSE,TRUE,2
+"Legally protected","Aves","Tyto alba","Barn Owl","WCA 1981 Schedule 1 (Part I); WCA 1981 Schedule 3 (Part I)",FALSE,FALSE,2
+"Legally protected","Aves","Circus cyaneus","Hen Harrier","WCA 1981 Schedule 1 (Part I); WCA 1981 Schedule 1A",TRUE,TRUE,1
+"Legally protected","Aves","Loxia curvirostra","Crossbill","WCA 1981 Schedule 1 (Part I)",FALSE,FALSE,1
+"Legally protected","Aves","Plectrophenax nivalis","Snow Bunting","WCA 1981 Schedule 1 (Part I)",FALSE,TRUE,1
+"Legally protected","Mammalia","Pipistrellus pipistrellus","Common Pipistrelle","HR 1994 Schedule 2: European protected species",TRUE,FALSE,310
+"Legally protected","Mammalia","Pipistrellus pygmaeus","Soprano Pipistrelle","HR 1994 Schedule 2: European protected species",TRUE,FALSE,57
+"Legally protected","Mammalia","Sciurus vulgaris","Red Squirrel","WCA 1981 Schedule 5; WCA 1981 Schedule 6",TRUE,FALSE,56
+"Legally protected","Mammalia","Plecotus auritus","Brown Long-eared Bat","HR 1994 Schedule 2: European protected species",TRUE,FALSE,6
+"Legally protected","Mammalia","Meles meles","Badger","PBA 1992 not applicable; WCA 1981 Schedule 6",FALSE,TRUE,1
+"Legally protected","Mammalia","Myotis","Myotis Bat species","HR 1994 Schedule 2: European protected species",FALSE,FALSE,1
+"Legally protected","Reptilia","Zootoca vivipara","Common Lizard","WCA 1981 Schedule 5 1, 4",FALSE,FALSE,4
+"Legally protected","Reptilia","Anguis fragilis","Slow-worm","WCA 1981 Schedule 5 1, 4",FALSE,FALSE,2
+"Legally protected","Reptilia","Vipera berus","Adder","WCA 1981 Schedule 5 1, 4",TRUE,FALSE,2
