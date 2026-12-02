@@ -1,7 +1,7 @@
 #loading packages
 library(tidyverse)  
 
-#loading data, latin1 because the file has degree symbols from an older encoding
+#loading data, latin1 because the file has degree symbols from an older version
 photos <- read.csv("mammals.csv", na.strings = c("", "NA"), fileEncoding = "latin1")
 photos <- subset(photos, !is.na(eventID))   #removing empty rows
 
