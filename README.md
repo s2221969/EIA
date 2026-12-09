@@ -57,10 +57,13 @@ Data, metadata, and annotated code for an Ecological Impact Assessment of two hi
            - Phase	1	Habitat	Code (JNCC): JNCC phase 1 code
            - flag	(southhabitat.csv	only): points with errors in coordinates
        - northphase1fixedgeo.gpkg, southphase1fixedgeo.gpkg: phase 1 habitat polygons
-           - 
-       - northtarget.csv:
+           - phase1: JNCC phase 1 code
+           - area: polygon area in ha
+           - percentplot: habitat percent of the the total plot
+       - northtarget.csv, southtarget.csv: target notes points
+          - same columns as northhabitat.csv and southhabitat.csv
+          - TargetNotes: incidental notes for each point
        - rawvegetationdata.xlsx: vegetation transect surveys and phase 1 habitat codes, with incidental mammal target notes
-       - southtarget.csv
 
 **How to read Event ID's**  
   
