@@ -2,8 +2,8 @@
 Data, metadata, and annotated code for an Ecological Impact Assessment of two hillsides on the Isle of Arran. Field work took place on the North and South slopes of Lochranza on 13-15 September, 2026.
 
 **Contents**
-  Desk Study Data
-      NBNspeciesofinterest.R: Occurrences filtered by accepted records (excluding aquatic), flagging species of interest
+  Desk Study Data/
+      NBNspeciesofinterest.R: Occurrences filtered by accepted records (excluding aquatic), flagging species of interest/
       README.html, citation.csv, headings.csv: citation data, data licenses, and column definitions that came with the downloaded data
       data.csv: NBN occurrence records downloads
           columns defined in headings.csv
