@@ -9,26 +9,58 @@ Data, metadata, and annotated code for an Ecological Impact Assessment of two hi
           - columns defined in headings.csv
       - deskstudyspecies.xlsx: lists of species statuses 
       - nbnspeciesofinterest.csv: R output; species with corresponding legal statuses and record counts 
-  
   - Bird and Bat Data
       - birdbat.csv: point counts, audiomoth recordings from BirdNET and Batdetect2
           - occurrenceStatus: 1 = present, 0 = absent
           - unnamed columns = empty
       - birdbatanalysis.R: bird richness, bat richness, and species of interest
       - rawbirdbatdata.xlsx: original bird and bat survey data (input for birdbat.csv)
-      - summarbats.png, summarybirds.png, summarybidsbats.csv: R outputs: richness and species of interest separated by slope and survey method
-    
+      - summarbats.png, summarybirds.png, summarybidsbats.csv: R outputs: richness and species of interest separated by slope and survey metho   
   - Bog Data
       - boganalysis.R: Dip site count and number of individuals per taxon 
       - bogdata.csv: Samples from pond dips and kick samples
       - bogpondtaxa.csv: R output: sites and individuals per taxon 
       - rawbogdata.xlsx: original bog survey data (vegetation points, pond dips, kick samples)
   - Insect Data 
-       - rawinsectdata.xlsx:
+       - habitatbyplot.csv: R output: mean taxa and individuals per sample per habitat
+       - insectanalysis.R: Richness, species accumulation, ticks, habitat by slope
+       - insects.csv: sweep netting and moth trapping
+       - rawinsectdata.xlsx: original insect survey data
+       - richnessbyplot.csv, summarybyplot.csv: R output: total taxa, mean taxa, individuals per slope
+       - ticksbyplot.csv,ticksbyhabitat.csv: tick count per slope and habitat
+       - habitatbyplot.csv: R output: mean taxa, individuals per sample per habitat
+       - specieslistbyplot.csv: R output: individuals per taxon per slope
   - Mammal Data
-      - rawmammaldata.xlsx:
+      - mammalanalysis.R: number of independent events and events per camera day per species per slope
+      - mammals.csv: camera trap records
+         - OccurenceTimeStamp: time on the photo
+         - AirTemperature: temperature in Farenheit recorded by the camera
+         - DayOrNight: time of day of photo
+         - CommonName, ScientificName: species names
+         - QuantityIndividuals: number of individuals in the photo
+         - HabitatType: habitat where the camera is placed
+         - ImageID: file name of photo
+         - GroupID: survey group ID
+         - decimalatitude, decimallongitdue: camera coordinates (longitude misspelled in the original file)
+         - Direction: cardinal direction
+      - mammalsbyplot.csv: R output: species table by slope 
+      - rawmammaldata.xlsx: original mammal survey data 
   - Vegetation Data
+       - bogpoints.gpkg: bog sampling locations with target notes
+           - locationID, eventIDs: sampling location and recorded event
+           - lat, lon: WGS	84	decimal	degrees location
+           - note, tn: target notes and their number 
+       - northhabitat.csv, southhabitat.csv: phase 1 survey sampling points with habitat codes
+           - what3words: W3W localization for each survey point
+           - decimalLatitude,	decimalLongitude: WGS	84	decimal	degrees location
+           - Habitat type: habitat type classified in the field
+           - Phase	1	Habitat	Code (JNCC): JNCC phase 1 code
+           - flag	(southhabitat.csv	only): points with errors in coordinates
+       - northphase1fixedgeo.gpkg, southphase1fixedgeo.gpkg: phase 1 habitat polygons
+           - 
+       - northtarget.csv:
        - rawvegetationdata.xlsx: vegetation transect surveys and phase 1 habitat codes, with incidental mammal target notes
+       - southtarget.csv
 
 **How to read Event ID's**  
   
