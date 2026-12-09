@@ -66,7 +66,15 @@ Data, metadata, and annotated code for an Ecological Impact Assessment of two hi
        - rawvegetationdata.xlsx: vegetation transect surveys and phase 1 habitat codes, with incidental mammal target notes
 
 **Reading Raw Data Event ID's**
-
+- NS = North Slope, SS = South Slope
+- dates = day + month (13 September = 139)
+- occurrenceID = eventID + record number
+- Vegetation
+    - SS-Veg-TS-149-2 --> slope, vegetation, transect, date, transect number
+- Bog
+    - SS-INV-PD-139-1 --> plot, group (BOG = vegetation, INV = aquatic invertebrates), method (BP = bog phase 1 point, PD = pond dip, KS = kick sample), date, sample number
+- Mammals
+    - NS-Mam-CT-139-1 --> 
 **Reproducing Outputs**  
 1. download repository
 2. downloade necessary packages in Rstudio
