@@ -65,7 +65,14 @@ Data, metadata, and annotated code for an Ecological Impact Assessment of two hi
           - TargetNotes: incidental notes for each point
        - rawvegetationdata.xlsx: vegetation transect surveys and phase 1 habitat codes, with incidental mammal target notes
 
-**How to read Event ID's**  
+**Reading Raw Data Event ID's**
+
+**Reproducing Outputs**  
+1. download repository
+2. downloade necessary packages in Rstudio
+3. set the working directory to the script's folder
+4. Open	the	.gpkg	files	in any GIS software
+
   
     
       
