@@ -81,6 +81,7 @@ Data, metadata, and annotated code for an Ecological Impact Assessment of two hi
     - BBS-PC-149-1 --> birds and bats, point count, date, point number
 - Audiomoths
     - NS-BBS-AUBA-E139-1 --> slope, birds and bats, recording type (AUBA = bats, AUBI = birds), period (M/A/E = morning, afternoon, evening), date, recorder number
+
 **Reproducing Outputs**  
 1. download repository
 2. downloade necessary packages in Rstudio
