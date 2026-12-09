@@ -1,7 +1,7 @@
 **Isle of Arran Field Course Ecological Impact Assessment 2026**
 Data, metadata, and annotated code for an Ecological Impact Assessment of two hillsides on the Isle of Arran. Field work took place on the North and South slopes of Lochranza on 13-15 September, 2026.
 
-**Contents**
+**Contents**: Each folder has survey group's raw data, the csv input, the R script, and R outputs
   - Desk Study Data
       - NBNspeciesofinterest.R: Occurrences filtered by accepted records (excluding aquatic), flagging species of interest
       - README.html, citation.csv, headings.csv: citation data, data licenses, and column definitions that came with the downloaded data
