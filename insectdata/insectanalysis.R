@@ -1,6 +1,7 @@
 #loading packages
 library(tidyverse)   #data management (dplyr, tidyr) and figures (ggplot2)
 library(vegan)       #species accumulation curves and Chao2
+library(patchwork)   #joins separate plots side by side
 set.seed(1234)       #so random permutations give the same results every time
 
 #loading data; blank cells are read as NA
@@ -91,14 +92,70 @@ richness.long <- richness.no.ticks %>%
   mutate(measure = factor(measure, levels = c("gamma", "mean_alpha", "individuals"),
                           labels = c("Total taxa", "Mean taxa per sample", "Total individuals")))
 
-ggplot(richness.long, aes(plot, value, fill = plot)) +
-  geom_col(width = 0.6, colour = "black") +
-  geom_text(aes(label = round(value, 1)), vjust = -0.4, size = 3.5) +
-  facet_wrap(~ measure, scales = "free_y", nrow = 1) +
-  scale_y_continuous(expand = expansion(mult = c(0, 0.12))) +
+#order of each sweep-net taxon (insects.csv has no order column)
+#taxa identified only above order level, or with an unrecognised name, are kept as their own group
+order.lookup <- c(
+  "Acanthosoma haemorrhoidale" = "Hemiptera", "Aphididae" = "Hemiptera", "Aphrophora alni" = "Hemiptera",
+  "Cicadellidae" = "Hemiptera", "Delphacidae" = "Hemiptera", "Euceraphis betulae" = "Hemiptera",
+  "Hemiptera" = "Hemiptera", "Miridae" = "Hemiptera", "Nabis ericetorum" = "Hemiptera",
+  "Neophilaenus" = "Hemiptera", "Orthotylus ericetorum" = "Hemiptera", "Stygnocoris sabulosus" = "Hemiptera",
+  "Chironomidae" = "Diptera", "Culicidae" = "Diptera", "Diptera" = "Diptera", "Mesembrina meridiana" = "Diptera",
+  "Psychodidae" = "Diptera", "Scatopse notata" = "Diptera", "Sepsidae" = "Diptera", "Sepsis" = "Diptera",
+  "Syrphidae" = "Diptera", "Tipulidae" = "Diptera",
+  "Braconidae" = "Hymenoptera", "Formicidae" = "Hymenoptera", "Gelis" = "Hymenoptera", "Hymenoptera" = "Hymenoptera",
+  "Chrysomelidae alticini" = "Coleoptera", "Coleoptera" = "Coleoptera", "Lochmaea suturalis" = "Coleoptera",
+  "Staphylinidae" = "Coleoptera",
+  "Eupithecia centaureata" = "Lepidoptera", "Gymnoscelis rufifasciata" = "Lepidoptera", "Lepidoptera" = "Lepidoptera",
+  "Macrothylacia rubi" = "Lepidoptera", "Xestia agathina" = "Lepidoptera",
+  "Odiellus spinosus" = "Opiliones", "Opiliones" = "Opiliones", "Paroligolophus agrestis" = "Opiliones",
+  "Araneae" = "Araneae", "Neuroptera" = "Neuroptera", "Psocodea" = "Psocodea",
+  "Tetranychidae" = "Trombidiformes",
+  "Arachnida" = "Arachnida (not to order)", "Collembola" = "Collembola (not to order)",
+  "Luctridae" = "Luctridae (unrecognised)")
+
+#taxa on each plot (no ticks) with their order; orders with fewer than 2 taxa on both plots go into "Other"
+sweep.taxa <- sweep %>% subset(scientificName != "Ixodida") %>%
+  distinct(plot, scientificName) %>% mutate(order = order.lookup[scientificName])
+sum(is.na(sweep.taxa$order))   #should be 0: every taxon has an order
+order.counts <- sweep.taxa %>% count(plot, order)
+big.orders <- order.counts %>% group_by(order) %>% summarise(max = max(n)) %>% subset(max >= 2) %>% pull(order)
+order.counts <- order.counts %>% mutate(order = ifelse(order %in% big.orders, order, "Other")) %>%
+  group_by(plot, order) %>% summarise(n = sum(n), .groups = "drop")
+order.counts   #number of taxa in each order on each plot
+
+#stacking order: largest orders at the bottom, "Other" on top
+order.sizes <- order.counts %>% subset(order != "Other") %>% group_by(order) %>% summarise(total = sum(n)) %>% arrange(desc(total))
+order.counts$order <- factor(order.counts$order, levels = rev(c(order.sizes$order, "Other")))
+order.counts$label <- paste0(order.counts$order, " (", order.counts$n, ")")
+
+#panel 1: total taxa, each bar split into orders
+gamma.panel <- ggplot(order.counts, aes(plot, n, fill = plot)) +
+  geom_col(width = 0.7, colour = "black") +
+  geom_text(aes(label = label), position = position_stack(vjust = 0.5), size = 2.6,
+            colour = ifelse(order.counts$plot == "North", "white", "black")) +
+  geom_text(data = richness.no.ticks, aes(plot, gamma, label = gamma), inherit.aes = FALSE, vjust = -0.4, size = 3.5) +
+  facet_wrap(~ "Total taxa") +   #grey title box on top, like the other panels
+  scale_y_continuous(expand = expansion(mult = c(0, 0.08))) +
   scale_fill_manual(values = c(North = "grey40", South = "grey80")) +
-  labs(x = NULL, y = NULL) + theme_bw() + theme(legend.position = "none")
-ggsave("summarybyplot.png", width = 8, height = 3.5, dpi = 300)
+  labs(x = NULL, y = "Number of taxa") + theme_bw() + theme(legend.position = "none")
+
+#y axis title for the other two panels
+y.titles <- c("Mean taxa per sample" = "Taxa per sample", "Total individuals" = "Number of individuals")
+
+#function that makes one panel, with its name as the title on top and its own y axis title
+make.panel <- function(m) {
+  ggplot(filter(richness.long, measure == m), aes(plot, value, fill = plot)) +
+    geom_col(width = 0.6, colour = "black") +
+    geom_text(aes(label = round(value, 1)), vjust = -0.4, size = 3.5) +
+    facet_wrap(~ measure) +
+    scale_y_continuous(expand = expansion(mult = c(0, 0.12))) +
+    scale_fill_manual(values = c(North = "grey40", South = "grey80")) +
+    labs(x = NULL, y = y.titles[[m]]) + theme_bw() + theme(legend.position = "none")
+}
+
+#total taxa panel is wider so the order labels fit
+gamma.panel + make.panel("Mean taxa per sample") + make.panel("Total individuals") + plot_layout(widths = c(1.6, 1, 1))
+ggsave("summarybyplot.png", width = 9, height = 5, dpi = 300)
 
 #species accumulation curves, estimate of taxa via Chao2 (excluding ticks)
 #shows how many new taxa were found as more samples were added; a curve still rising means more taxa are likely present
